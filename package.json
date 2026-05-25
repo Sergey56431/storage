@@ -1,0 +1,20 @@
+{
+  "name": "@lib/storage",
+  "version": "1.0.0",
+  "description": "Моя библиотека для работы с хранилищами",
+  "source": "src/index.js",
+  "main": "dist/storage.min.js",
+  "scripts": {
+    "publish": "npm run build && npm publish",
+    "watch": "parcel watch",
+    "build": "parcel build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "files": [
+    "./dist"
+  ],
+  "private": true,
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  }
+}

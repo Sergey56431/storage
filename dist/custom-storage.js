@@ -1,16 +1,4 @@
-
-function $parcel$defineInteropFlag(a) {
-  Object.defineProperty(a, '__esModule', {value: true, configurable: true});
-}
-
-function $parcel$export(e, n, v, s) {
-  Object.defineProperty(e, n, {get: v, set: s, enumerable: true, configurable: true});
-}
-
-$parcel$defineInteropFlag(module.exports);
-
-$parcel$export(module.exports, "default", () => $4fa36e821943b400$export$2e2bcd8739ae039);
-class $4fa36e821943b400$export$2e2bcd8739ae039 {
+class $e77feb0aa7cafcbf$export$9f5abbff6b750a66 {
     constructor(prefix = 'app_', storage = 'localStorage'){
         this.storage = this._selectStorage(storage);
         this.prefix = prefix;
@@ -39,7 +27,7 @@ class $4fa36e821943b400$export$2e2bcd8739ae039 {
             console.warn("\u041D\u0435\u0442 \u0434\u0430\u043D\u043D\u044B\u0445");
             return;
         }
-        if (data.ttl != null && Date.now() - data.timestamp <= data.ttl) {
+        if (data.ttl != null && Date.now() - data.timestamp > data.ttl) {
             this.remove(key);
             return;
         }
@@ -65,4 +53,5 @@ class $4fa36e821943b400$export$2e2bcd8739ae039 {
 }
 
 
-//# sourceMappingURL=storage.min.js.map
+export {$e77feb0aa7cafcbf$export$9f5abbff6b750a66 as CustomStorage};
+//# sourceMappingURL=custom-storage.js.map

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h1>Тест Библиотеки</h1>
+
+<script type="module">
+    import {CustomStorage} from "../dist/custom-storage";
+
+    const customStorage = new CustomStorage()
+    customStorage.set('apps', 'test', 500000);
+    console.log(customStorage.get('test'));
+</script>
+</body>
+</html>
